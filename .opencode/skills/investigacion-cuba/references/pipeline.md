@@ -1,6 +1,6 @@
 ---
 name: pipeline
-description: Diagrama detallado de las 7 fases del pipeline de investigación con reglas de transición y condiciones de parada.
+description: Diagrama detallado de las 8 fases del pipeline de investigación con reglas de transición y condiciones de parada.
 ---
 
 # Pipeline de Investigación: Reglas de Transición

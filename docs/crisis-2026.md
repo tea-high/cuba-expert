@@ -96,14 +96,26 @@ El presidente Trump emitió la **Orden Ejecutiva 14380**, imponiendo aranceles a
 - La administración de Sheinbaum optó por priorizar la relación comercial con EE. UU.
 - Pemex detuvo los cargamentos programados.
 
+### 12.2.2b Ayuda Humanitaria de México
+
+A pesar de la suspensión de envíos de petróleo, México continuó enviando ayuda humanitaria. El **7 de junio de 2026** llegó a La Habana el **sexto cargamento de ayuda humanitaria** mexicano desde febrero, según constató AFP. [Fuente: AFP — 7 junio 2026]
+
+Los cargamentos incluyen alimentos, medicinas y suministros básicos, pero no combustible para la generación eléctrica.
+
 ### 12.2.3 Colapso del Sistema Eléctrico Nacional (SEN)
 
 La combinación de la pérdida de petróleo venezolano y el bloqueo de Trump provocó el colapso del sistema eléctrico:
 
 - **Marzo 2026:** colapso total de la red nacional en dos ocasiones.
 - **Abril 2026:** nuevo colapso masivo.
-- Apagones de hasta **20 horas diarias** en varias provincias.
+- **14 de mayo de 2026:** récord histórico de déficit — **2,174 MW**, con casi el **70% del país simultáneamente sin electricidad**. El ministro de Energía, Vicente de la O Levy, confirmó que Cuba había agotado sus reservas de diésel y fuel oil. [Fuente: Al Jazeera, BBC — 14 mayo 2026]
+- **15 de junio de 2026:** la planta termoeléctrica Antonio Guiteras (la más potente del país) sufre su **15.ª avería del año**; requiere reemplazo de más de 100 soldaduras defectuosas. [Fuente: CubaHeadlines — 18 junio 2026]
+- Apagones de hasta **20–26 horas diarias** en La Habana; **24 horas sin interrupción** reportadas en algunos distritos.
+- **Hasta 85 horas consecutivas** sin electricidad en municipios de la provincia de Matanzas. [Fuente: ARCS — 18 junio 2026]
+- **Hasta 80 horas consecutivas** en provincias orientales como Granma.
 - Las centrales termoeléctricas (Antonio Guiteras, Felton, Cienfuegos, etc.) operaban muy por debajo de su capacidad por falta de combustible y mantenimiento.
+- **106 plantas de generación distribuida** detenidas por falta de combustible, dejando 890 MW fuera de servicio.
+- **54 parques solares** (instalados recientemente) proporcionaron alivio marginal: 444 MW pico al mediodía, insuficientes para la demanda nocturna. [Fuente: CubaHeadlines — 18 junio 2026]
 - Hospitales operando con generadores de emergencia —combustible racionado para cirugías críticas.
 - Acueductos sin electricidad para bombear agua potable.
 - Cámaras de refrigeración de alimentos paralizadas, pérdidas masivas de cosechas y alimentos almacenados.
@@ -112,9 +124,20 @@ La combinación de la pérdida de petróleo venezolano y el bloqueo de Trump pro
 
 - Suministros de alimentos y medicinas reducidos en un 60–70%.
 - Desabastecimiento crítico de medicamentos para enfermedades crónicas (hipertensión, diabetes, asma).
+- **Medicamentos esenciales al 30%** del suministro normal. [Fuente: UN News — 8 junio 2026]
+- **Mortalidad infantil duplicada**: 9.9 por cada 1,000 nacidos vivos. [Fuente: UN Human Rights Chief Volker Türk — 8 junio 2026]
+- **Supervivencia de cáncer infantil** reducida del 85% al 65%. [Fuente: UN News — 8 junio 2026]
+- **Producción de alimentos reducida 60%** por falta de combustible en toda la cadena (cultivo, cosecha, transporte, refrigeración). [Fuente: UN News — 8 junio 2026]
+- **5 millones de personas** con enfermedades crónicas enfrentan interrupción de tratamientos.
+- **Más de 32,000 mujeres embarazadas** expuestas a riesgos adicionales.
+- **170 contenedores de ayuda humanitaria** de la ONU sin poder distribuirse por falta de combustible. [Fuente: AFP — 10 junio 2026]
 - Sistema de transporte público colapsado por falta de combustible.
 - Incremento de la desnutrición infantil.
 - Migración interna hacia áreas rurales con mejor acceso a alimentos.
+
+**Advertencia de la ONU:** El Alto Comisionado de la ONU para los Derechos Humanos, Volker Türk, declaró el 8 de junio de 2026: "Los niños están muriendo porque los médicos no pueden acceder a medicamentos esenciales. Esto es inaceptable." [Fuente: UN News — 8 junio 2026]
+
+**Oferta de ayuda de EE. UU.:** La administración Trump ofreció **$100 millones en ayuda humanitaria** (alimentos y medicinas), canalizada a través de la Iglesia Católica y organizaciones independientes, sin pasar por el gobierno cubano. La oferta fue condicionada a "reformas significativas" del sistema político cubano. Díaz-Canel respondió que aceptaría la ayuda si se canalizaba "según prácticas humanitarias universalmente reconocidas". [Fuente: TodayWhy/ABC News — mayo 2026]
 
 ---
 
@@ -147,6 +170,16 @@ Trump firmó la **EO 14404**: "Imposing Sanctions on Those Responsible for Repre
 **11 de junio de 2026:**
 - Sanciones contra **Raúl Alejandro Castro Calis** (nieto de Raúl Castro).
 
+**23 de junio de 2026:**
+- Sanciones contra cinco entidades adicionales vinculadas a GAESA, anunciadas por el Secretario de Estado Marco Rubio como parte de la "red de generación de ingresos del régimen":
+  - **RAFIN S.A.** — institución financiera vinculada a GAESA
+  - **Banco Financiero Internacional S.A. (BFI)** — banco estatal
+  - **Almacenes Universales S.A. (AUSA)** — logística y almacenamiento, opera en el Puerto de Mariel
+  - **GeoMinera, S.A.** — empresa estatal de minería
+  - **Empresa Siderúrgica José Martí (Antillana de Acero)** — siderúrgica estatal
+  - **Annalie Lilliam Rueda Cardero** — familiar adulto de Alejandro Castro Espín
+- Significado: las sanciones apuntan directamente a los nodos financieros, logísticos y mineros del régimen, más allá del sector energético. [Fuente: U.S. Department of State — 23 junio 2026]
+
 ### 12.3.3 Indictment de Raúl Castro
 
 La administración Trump emitió un **indictment formal contra Raúl Castro** por su presunta responsabilidad en el derribo de dos avionetas pilotadas por Hermanos al Rescate el 24 de febrero de 1996:
@@ -174,14 +207,17 @@ El Secretario de Estado Marco Rubio fue el principal impulsor de la línea dura 
 La organización **Prisoners Defenders** documentó un aumento sostenido:
 
 | Fecha | Presos políticos |
-|---|---|
+|---|---|---|
 | Marzo 2026 | 1,214 |
 | Abril 2026 | 1,260 |
-| Junio 2026 | 1,281 |
+| Mayo 2026 | 1,281 |
+| Junio 2026 | 1,281 (confirmado, UPI 11 junio) |
 
 - Cifra récord en la historia contemporánea de Cuba.
 - Incluye participantes de las protestas de julio 2021 que aún permanecen encarcelados.
 - Nuevos arrestos por "desórdenes públicos", "desacato" y "peligro al orden constitucional".
+- **6.ª muerte de preso político desde 2023:** Ernesto Brieva Sempé falleció bajo custodia por enfermedad renal crónica y desnutrición severa, sin recibir diálisis adecuada. [Fuente: UPI/Prisoners Defenders — 11 junio 2026]
+- **Luis Manuel Otero Alcántara** (líder del movimiento San Isidro) continúa en prisión en Guanajay y se declaró en huelga de hambre. [Fuente: Cuba Center/Amnistía Internacional — junio 2026]
 
 ### 12.4.2 Ola de Protestas
 
@@ -207,10 +243,19 @@ La organización **Prisoners Defenders** documentó un aumento sostenido:
 
 ### 12.4.5 Liberación de Presos
 
+**Abril 2026:**
+- El 3 de abril, el gobierno anunció la liberación de **2,010 presos** como "gesto humanitario" en Semana Santa.
+- Según el gobierno: incluía extranjeros, mujeres, jóvenes y mayores de 60 años.
+- **Verificación independiente** (Prisoners Defenders, Cubalex, Observatorio Cubano): la abrumadora mayoría eran delincuentes comunes. Más de 1,200 presos políticos y de conciencia permanecieron encarcelados.
+- Es la **quinta liberación masiva desde 2011** (más de 11,000 personas liberadas desde entonces). [Fuente: Reuters/AP/BBC — 3 abril 2026]
+
+**Marzo 2026:**
 - **Marzo 2026:** el gobierno liberó a más de 2,000 prisioneros (incluyendo presos comunes y algunos políticos).
 - Interpretaciones divididas:
   - Oficial: "gesto humanitario".
   - Independiente: medida para aliviar presión internacional y prepararse para posibles negociaciones.
+
+**Nota:** Amnistía Internacional y Human Rights Watch señalaron que las liberaciones excluyeron a la mayoría de los presos políticos y no abordaron las violaciones sistemáticas contra detenidos políticos. [Fuente: HRW — abril 2026]
 
 ---
 
@@ -359,7 +404,11 @@ Ni Rusia ni China podían reemplazar el volumen de petróleo venezolano:
   - **Marzo 2026:** Presente cuando Díaz-Canel confirmó negociaciones con EE.UU.
   - **Abril 2026:** Participó en la reunión con funcionarios de EE.UU. en La Habana donde se planteó ultimátum de liberar presos políticos.
   - **Junio 2026:** Presente en la visita del director de la CIA John Ratcliffe a La Habana.
-- **Primera entrevista pública:** 19 de junio 2026, con The National (EE.UU.), defendiendo las 176 reformas económicas y enviando señales de diálogo a Washington.
+- **Primera entrevista pública:** 19 de junio 2026, con *The National* (EE.UU.). En la entrevista:
+  - Defendió las 176 reformas económicas como necesarias para "mover la economía hacia adelante".
+  - Envió señales de diálogo a Washington.
+  - Fue la primera vez que un miembro del círculo íntimo de la familia Castro concedía una entrevista a medios internacionales.
+  - La entrevista se produjo un día después de la aprobación de las reformas por la Asamblea Nacional. [Fuente: AP — 19 junio 2026]
 - **Análisis:** No es un líder independiente. Es el mensajero / intermediario del entorno de Raúl Castro con los Estados Unidos. Su función es representar los intereses de la familia Castro en las negociaciones.
 
 ### 12.9.4 Actividad Económica y Lujos
@@ -419,38 +468,87 @@ Ni Rusia ni China podían reemplazar el volumen de petróleo venezolano:
 
 ---
 
-## 12.10 Reformas Económicas de Junio 2026
+## 12.11 Reformas Económicas de Junio 2026
 
 ### 12.10.1 Aprobación de las 176 Medidas
 
-El 18 de junio de 2026, el Comité Central del PCC aprobó 176 medidas económicas en 23 ejes, con voto unánime. **Nota crítica:** Estas reformas fueron aprobadas con el visto bueno de Raúl Castro (vía videoconferencia), no por iniciativa de Díaz-Canel. El círculo Castro/GAESA mantiene el control sobre cualquier apertura económica.
+El **18 de junio de 2026**, la Asamblea Nacional del Poder Popular (órgano legislativo) aprobó por unanimidad **176 medidas económicas en 23 ejes**, tras la aprobación previa del Comité Central del PCC el 17 de junio. El Primer Ministro Manuel Marrero Cruz presentó el paquete ante los diputados. [Fuente: AFP/AP — 18-19 junio 2026]
+
+**Nota crítica:** Estas reformas fueron aprobadas con el visto bueno de Raúl Castro (vía videoconferencia), no por iniciativa de Díaz-Canel. El círculo Castro/GAESA mantiene el control sobre cualquier apertura económica. Marrero declaró que las medidas "no constituyen una rendición" sino que son "concebidas como un ejercicio soberano para preservar las conquistas de la Revolución sin renunciar al socialismo". [Fuente: World-Outlook — 22 junio 2026]
 
 **Medidas principales:**
-- Reducción de ministerios: 27 → 21
-- Apertura de inversión extranjera sin joint ventures obligatorios
-- Empresas privadas de más de 100 empleados
-- Autorización de bancos privados
-- Mercado digital de divisas
-- Propiedad privada de inmuebles
-- Participación de cubanos residentes en el exterior
+- **Liberalización del comercio exterior:** abolición virtual del monopolio estatal del comercio exterior. Empresas privadas pueden importar y exportar directamente sin intermediación estatal. [Fuente: CryptoBriefing — 20 junio 2026]
+- **Bancos privados autorizados:** por primera vez desde 1960, se permite la creación de bancos privados. [Fuente: AP — 18 junio 2026]
+- **Empresas privadas de más de 100 empleados:** se elimina el techo máximo de empleados. Propietarios pueden tener múltiples empresas. [Fuente: AFP — 19 junio 2026]
+- **Inversión extranjera sin joint ventures obligatorios:** inversores extranjeros pueden adquirir participaciones en empresas estatales sin asociación forzosa con el gobierno. [Fuente: CryptoBriefing — 20 junio 2026]
+- **Apertura del sector inmobiliario:** venta de propiedades estatales a entidades extranjeras, nacionales y cubanos residentes en el exterior. [Fuente: Akerman LLP — 24 junio 2026]
+- **Participación de cubanos residentes en el exterior:** como inversores en la economía nacional.
+- **Reducción de ministerios:** de 27 a 21.
+- **Eliminación gradual de subsidios estatales:** cambio de subsidiar productos a subsidiar personas vulnerables.
+- **Cadenas de comida rápida** autorizadas a establecerse en la isla. [Fuente: AP — 19 junio 2026]
 - Eliminación gradual de subsidios estatales
+
+**Reacción internacional:**
+- Calificado como "el cambio estructural más significativo desde la revolución de 1959" (CryptoBriefing, AP).
+- Observadores señalaron que, sin embargo, la implementación depende de reglas secundarias aún no escritas.
+- El economista Luis Carlos Battista (U. de Salamanca): "Elementos que durante décadas fueron pilares de la economía revolucionaria, como el monopolio estatal del comercio exterior y la centralización de las fuerzas productivas, han sido desmantelados." [Fuente: AP — 19 junio 2026]
 
 ### 12.10.2 Viabilidad y Críticas
 
 - **Sin calendario de implementación:** Las 176 medidas no tienen fechas de entrada en vigor ni mecanismos de supervisión.
 - **Sin condiciones para el éxito:** Cuba carece de energía, divisas, tecnología y demanda externa para hacer viables las reformas. Como señaló el economista cubano Pedro Monreal: "sin combustible, no hay economía".
 - **Control de GAESA:** El 80% de la economía sigue siendo estatal. GAESA controla los sectores lucrativos (turismo, remesas, banca, telecomunicaciones). Las reformas no tocan el poder económico de GAESA.
-- **Díaz-Canel:** "No por presiones de los yanquis, sino soberanamente" — retórica que enmascara la realidad de que las reformas son una medida de supervivencia, no de apertura política.
+- **Sanciones de EE. UU.:** analistas señalan que inversores extranjeros que negocien con Cuba pueden ser penalizados en el sistema financiero estadounidense, lo que desincentiva la inversión. [Fuente: Rio Times — 20 junio 2026]
+- **Díaz-Canel:** "No por presiones de los yanquis, sino soberanamente" — retórica que enmascara la realidad de que las reformas son una medida de supervivencia, no de apertura política [Fuente: AP — 13 junio 2026].
+
+### 12.10.2b Suspensión de Visa y Mastercard (6 de junio)
+
+El **6 de junio de 2026**, el Banco Central de Cuba anunció la suspensión de las transacciones con **Visa y Mastercard** en la isla, después de que un socio bancario extranjero terminara su relación con **Fincimex**, empresa financiera vinculada a GAESA. [Fuente: Tico Times/BBC — 8-16 junio 2026]
+
+- La suspensión afectó la capacidad de turistas extranjeros para pagar hoteles, restaurantes y servicios.
+- La medida eliminó uno de los pocos canales de pago electrónico que funcionaban en la isla.
+- Profundizó el colapso del turismo, que ya había caído 55.8% en los primeros cuatro meses de 2026.
 
 ### 12.10.3 Reacción y Protestas Simultáneas
 
 - **16-19 junio 2026:** Protestas con cacerolazos e incendios de basureros en La Habana (Centro Habana, Santos Suárez, Vedado, Cayo Hueso, Luyanó, Cotorro, Regla, Guanabacoa) y Santiago de Cuba.
 - **Militarización:** Despliegue de vehículos pesados en Santiago de Cuba para disuadir protestas masivas.
 - **Contradicción:** Las reformas se aprueban mientras el régimen reprime las protestas que exigen precisamente lo que las reformas prometen.
+- **20 de junio de 2026:** Manuel Cuesta Morua (presidente del Consejo para la Transición Democrática en Cuba) fue detenido y sometido a "violencia sustancial" por convocar protestas contra el gobierno. [Fuente: AFP — 21 junio 2026]
+- **Cacerolazos como fenómeno cotidiano:** El diario The Guardian documentó que los cacerolazos (protestas con golpes de ollas) se habían convertido en algo habitual en La Habana ante los apagones interminables. [Fuente: The Guardian — 8 junio 2026]
 
 ---
 
-## 12.11 Fuentes
+## 12.12 Colapso del Turismo
+
+### 12.12.1 Caída de Visitantes
+
+El turismo, históricamente la segunda fuente de divisas de Cuba tras la exportación de servicios médicos, colapsó en 2026:
+
+- **328,608 turistas internacionales** entre enero y abril de 2026, una caída del **55.8%** respecto al mismo período de 2025. [Fuente: Tico Times — 8 junio 2026]
+- La BBC reportó una **caída del 58%** en visitantes extranjeros. [Fuente: BBC — 16 junio 2026]
+- **Canadá**, históricamente el mayor mercado emisor, redujo drásticamente los vuelos y paquetes turísticos.
+
+### 12.12.2 Cierre de Hoteles y Pérdida de Empleos
+
+- En **Cayo Santa María**, el cierre de hoteles operados por el grupo turístico militar **Gaviota** dejó a más de **7,000 trabajadores** sin empleo regular. [Fuente: Tico Times — 8 junio 2026]
+- Hoteles en Varadero y La Habana redujeron operaciones o fueron devueltos a operadores estatales.
+- Cadenas hoteleras internacionales redujeron su exposición al mercado cubano.
+
+### 12.12.3 Suspensión de Pagos Electrónicos
+
+- El **6 de junio de 2026**, Visa y Mastercard suspendieron transacciones en Cuba tras la ruptura entre un socio bancario extranjero y **Fincimex** (vinculada a GAESA). [Fuente: Tico Times — 8 junio 2026]
+- Esto eliminó la capacidad de la mayoría de los turistas de pagar con tarjeta, profundizando el colapso.
+
+### 12.12.4 Impacto Económico
+
+- La caída del turismo elimina una fuente crucial de divisas para un régimen que ya perdió el petróleo subsidiado venezolano.
+- Canadá, Rusia y algunos operadores europeos redujeron o suspendieron vuelos por falta de combustible para aeronaves en tierra.
+- El gobierno cubano reconoció que la caída del turismo agravó la escasez de divisas y la crisis económica general.
+
+---
+
+## 12.13 Fuentes
 
 **Captura de Maduro y crisis venezolana:**
 - Web research (Operation Absolute Resolve, enero 2026)
@@ -483,6 +581,41 @@ El 18 de junio de 2026, el Comité Central del PCC aprobó 176 medidas económic
 **Contexto global:**
 - Web research (Guerra de Irán — muerte de Khamenei, febrero 2026)
 - Reportes sobre Guerra de Ucrania y sus efectos en capacidades rusas
+
+**Datos humanitarios (UN):**
+- UN News — "Children are dying as US sanctions push Cuba to the brink" (8 junio 2026)
+- UN OCHA — Plan of Action United Nations System Cuba (marzo 2026)
+- ReliefWeb — Monitoreo Mensual (junio 2026)
+
+**Sanciones junio 2026:**
+- U.S. Department of State — "Further Sanctions on the Cuban Regime's Revenue Generation Network" (23 junio 2026)
+- Akerman LLP — "Cuba in June 2026: Reform on the Island, Pressure from Washington" (24 junio 2026)
+
+**Reformas económicas:**
+- AFP — "Cuba approves economic reforms" (18 junio 2026)
+- AFP — "Cuba adopts historic package of free-market reforms" (19 junio 2026)
+- AP — "Cuba pushes through sweeping free-market reforms" (19 junio 2026)
+- CryptoBriefing — "Cuba implements sweeping free-market reforms" (20 junio 2026)
+
+**Colapso del turismo:**
+- BBC — "Cuba tourism collapses as US pressure campaign bites" (16 junio 2026)
+- Tico Times — "Cuba's Tourism Industry Is Collapsing in Real Time" (8 junio 2026)
+
+**Presos políticos:**
+- UPI — "Cuba sets record for political prisoners" (11 junio 2026)
+- Prisoners Defenders — Reporte mayo 2026 (11 junio 2026)
+
+**Crisis energética:**
+- Al Jazeera — "'Absolutely no fuel': Cuba hit by blackouts" (14 mayo 2026)
+- CubaHeadlines — "Cuba Braces for Power Outages Exceeding 2,000 MW" (18 junio 2026)
+- ARCS — "Cuba: up to 80 hours of blackouts" (18 junio 2026)
+
+**Detención de disidentes:**
+- AFP — "Leading Cuba dissident denounces violence during detention" (21 junio 2026)
+
+**Ayuda humanitaria:**
+- AFP — "New aid shipment from Mexico arrives in Cuba" (7 junio 2026)
+- AFP — "Cuba says US oil blockade preventing UN aid distribution" (10 junio 2026)
 
 ---
 

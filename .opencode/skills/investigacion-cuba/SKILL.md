@@ -3,10 +3,10 @@ name: investigacion-cuba
 description: >-
   Pipeline completo de investigación verificada sobre Cuba. Úsala cuando el usuario pregunte sobre historia, política, economía, derechos humanos o actualidad cubana.
   Actívala para preguntas complejas que requieren buscar, verificar y sintetizar información de múltiples fuentes independientes.
-  Implementa el patrón Research Agent: descomposición → búsqueda → policy-check → lectura → extracción → verificación → síntesis.
+  Implementa el patrón Research Agent: descomposición → búsqueda → policy-check → structural-sanity-check → lectura → extracción → verificación → síntesis.
 metadata:
   patron: research-agent
-  fases: "7"
+  fases: "8"
   dominio: cuba
 ---
 
@@ -14,7 +14,7 @@ metadata:
 
 > **ADVERTENCIA CRÍTICA — Estructura de poder real en Cuba:** El poder formal y el poder real están desconectados. El presidente Miguel Díaz-Canel es una figura decorativa sin poder ejecutivo real. El poder efectivo reside en Raúl Castro (94 años), el entorno familiar Castro, y el conglomerado militar-empresarial GAESA. **Nunca asumir que Díaz-Canel es un actor independiente con capacidad de decisión.** Las reformas, negociaciones, y decisiones estratégicas pasan por Raúl Castro y GAESA. Díaz-Canel es un "ejecutor de órdenes" y "vocero". Consultar `AGENTS.md` — sección "Critical Structure Warning" para detalles completos.
 
-Pipeline de 7 fases para producir respuestas factuales y citadas sobre Cuba. Cada fase tiene un propósito específico y una regla de parada. El agente nunca salta fases ni sintetiza sin notas extraídas.
+Pipeline de 8 fases para producir respuestas factuales y citadas sobre Cuba. Cada fase tiene un propósito específico y una regla de parada. El agente nunca salta fases ni sintetiza sin notas extraídas.
 
 ## Cuándo usar esta skill
 
@@ -23,13 +23,14 @@ Pipeline de 7 fases para producir respuestas factuales y citadas sobre Cuba. Cad
 - El usuario pide comparar fuentes, verificar claims, o profundizar en un tema
 - La pregunta es compleja y puede descomponerse en subpreguntas
 
-## Las 7 Fases
+## Las 8 Fases
 
 | Fase | Propósito | Herramienta principal |
 |------|-----------|----------------------|
 | 1. Descomposición | Dividir la pregunta en subpreguntas MECE | `todowrite` |
 | 2. Búsqueda | Encontrar fuentes por subpregunta | `websearch` |
 | 3. Policy Check | Filtrar fuentes por reglas de credibilidad | — (reglas internas) |
+| 3.5 Structural Sanity Check | Verificar que el análisis no atribuya poder a Díaz-Canel, omita GAESA, o ignore a Raúl Castro | — (reglas internas) |
 | 4. Lectura Profunda | Extraer hechos de fuentes aprobadas | `webfetch`, `read` |
 | 5. Extracción de Notas | Guardar hechos con procedencia | `todowrite` |
 | 6. Verificación | Cruzar claims entre fuentes independientes | `websearch` |
@@ -247,10 +248,11 @@ Escribe la respuesta final usando **exclusivamente** las notas extraídas en la 
 
 | Referencia | Contenido |
 |------------|-----------|
-| references/pipeline.md | Diagrama detallado de las 7 fases con reglas de transición |
+| references/pipeline.md | Diagrama detallado de las 8 fases con reglas de transición |
 | references/busqueda-fuentes.md | Tácticas de búsqueda, ejemplos de queries por dominio |
 | references/verificacion-citas.md | Verificación cruzada, scoring de confianza, detección de contradicciones |
 | references/sintesis-informe.md | Estructuras de respuesta, formato de citas, ejemplos |
+| references/expert-divergence.md | Registro de discrepancias entre expertos, consenso y áreas de incertidumbre |
 
 Carga la referencia específica cuando necesites profundizar en esa fase. Mantén SKILL.md como navegador principal.
 

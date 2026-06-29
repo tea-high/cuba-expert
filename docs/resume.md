@@ -38,7 +38,14 @@
 | Homicidios | 4/100,000 hab. | 2019 | Banco Mundial |
 | Acceso electricidad | 100% | 2023 | Banco Mundial |
 | Internet (individuos) | 70% | 2024 | Banco Mundial |
-| Mujeres en parlamento | 56% | 2025 | Banco Mundial |
+ | Mujeres en parlamento | 56% | 2025 | Banco Mundial |
+ | PIB 2026 (proyectado) | −7.2% | 2026 | The Economist Intelligence Unit |
+ | PIB 2026 (proyectado, CEPAL) | −6.5% | 2026 | CEPAL |
+ | Turismo (llegadas ene-abr 2026) | 328,608 (−55.8% vs 2025) | 2026 | Oficiales cubanos / BBC |
+ | Mortalidad infantil | 9.9/1,000 nacidos vivos (duplicada) | 2026 | UN Human Rights Chief |
+ | Medicamentos esenciales disponibles | ~30% del suministro normal | 2026 | UN Human Rights Chief |
+ | Supervivencia cáncer infantil | 65% (reducida desde 85%) | 2026 | UN Human Rights Chief |
+ | Producción de alimentos | reducida 60% | 2026 | UN Human Rights Chief |
 
 ---
 
@@ -145,10 +152,13 @@
 - **Julio 2021:** Protestas históricas — las mayores desde 1994; sofocadas con represión masiva.
 - **2021–2023:** Crisis migratoria sin precedentes — ~500,000 cubanos emigran a EE. UU. (~5% de la población).
 - **2024:** Protestas adicionales por apagones y escasez.
-- **2026:** Crisis energética severa tras la intervención de EE. UU. en Venezuela y el bloqueo de petróleo venezolano a Cuba.
+- **Enero 2026:** Crisis energética severa tras la intervención de EE. UU. en Venezuela y el bloqueo de petróleo venezolano a Cuba (EO 14380).
 - **Enero 2026:** 32 soldados cubanos mueren en Venezuela durante la intervención estadounidense.
 - **Marzo 2026:** Díaz-Canel admite públicamente que las negociaciones con EE.UU. las dirige Raúl Castro — confirmando que no tiene poder real.
-- **Junio 2026:** Reformas económicas aprobadas con visto bueno de Raúl Castro (videoconferencia), no por iniciativa de Díaz-Canel.
+- **Mayo 2026:** Cuba agota sus reservas de diésel y fuel oil; récord de déficit eléctrico de 2,174 MW (70% del país sin luz simultáneamente).
+- **Junio 2026:** Reformas económicas aprobadas por la Asamblea Nacional (176 medidas, 18 de junio) con visto bueno de Raúl Castro (videoconferencia), no por iniciativa de Díaz-Canel.
+- **Junio 2026:** El turismo colapsa (−58% de visitantes); Visa y Mastercard suspenden operaciones en Cuba.
+- **Junio 2026:** ONU advierte que la mortalidad infantil se duplicó y los medicamentos esenciales están al 30% del suministro normal.
 
 ---
 
@@ -229,8 +239,13 @@
 - El 90% de la población vive en pobreza extrema según estándares internacionales.
 - Escasez crónica de alimentos, medicinas, combustible.
 - Apagones diarios (hasta 20 horas en algunas provincias).
+- Récord de déficit eléctrico: 2,174 MW en mayo 2026; provincia de Matanzas con apagones de hasta 85 horas consecutivas.
 - Colapso del turismo y de la ayuda venezolana.
+- Turismo: llegadas de visitantes cayeron 55.8–58% en 2026; Visa y Mastercard suspendidas desde el 6 de junio.
 - Dolarización parcial no oficial de la economía.
+- Mortalidad infantil duplicada (9.9/1,000); supervivencia de cáncer infantil reducida de 85% a 65%.
+- Medicamentos esenciales disponibles solo al 30% del suministro normal (UN Human Rights Chief, junio 2026).
+- Producción de alimentos reducida un 60% por falta de combustible.
 
 ---
 
@@ -334,6 +349,7 @@
 7. **Sucesión:** Díaz-Canel es figura decorativa sin poder real. El poder efectivo reside en Raúl Castro (94 años) y el entorno familiar Castro + GAESA. La sucesión post-Raúl es incierta: posibles candidatos incluyen a Alejandro Castro Espín (hijo, "El Tuerto"), Raúl Guillermo Rodríguez Castro (nieto, "El Cangrejo"), o Óscar Pérez-Oliva Fraga (viceprimer ministro, "La Lechuza"). Sin Raúl Castro, la cohesión de élites podría fragmentarse.
 8. **Dependencia de China y Rusia:** único soporte externo ante colapso de Venezuela.
 9. **Deterioro social:** aumento del crimen, prostitución, y economía informal/sumergida.
+10. **Colapso del turismo:** 55.8–58% de caída en visitantes; suspensión de Visa/Mastercard; cierre de hoteles; 7,000+ trabajadores hoteleros sin empleo en Cayo Santa María.
 
 ---
 
